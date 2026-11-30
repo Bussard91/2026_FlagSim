@@ -35,4 +35,3 @@ Alle Grafiken lassen sich als PNG herunterladen.
 - `R/import.R` – Einlesen, Trennzeichen erkennen, Werte und Codes aufbereiten
 - `R/flagging.R` – Regeln, Einstufung, Ergebnistabellen, Sensitivitätskurve
 - `R/plots.R` – Grafiken (Base R)
-- `tests/test_core.R` – Tests der Kernlogik: `Rscript tests/test_core.R`
