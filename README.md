@@ -4,14 +4,6 @@ Shiny-App, die zeigt, wie viele Laborbefunde betroffen sind, wenn Flag-Grenzen
 ("erhöht" / "erniedrigt") gesetzt oder geändert werden – auf Wunsch nach Alter und
 Geschlecht gestaffelt.
 
-## Starten
-
-Doppelklick auf **`FlagSim starten.bat`** oder in R:
-
-```r
-shiny::runApp("C:/Users/Startklar/OneDrive/Desktop/Vibe-Coding/FlagSim")
-```
-
 Benötigt R ≥ 4.4 mit den Paketen `shiny`, `bslib` und `DT`.
 
 ## Ablauf
